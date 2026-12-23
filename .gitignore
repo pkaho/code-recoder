@@ -38,6 +38,9 @@ tools/*.png
 tools/*.miora
 *.miora
 
+# ---- WorkBuddy 项目本地数据 ----
+.workbuddy/
+
 # ---- 编辑器 / 系统文件 ----
 .vscode/
 .idea/
