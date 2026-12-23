@@ -21,7 +21,6 @@ src-tauri/gen/schemas/
 *.AppImage
 
 # ---- 运行时数据库与配置（含真实作品数据，勿提交）----
-*.db
 *.db-journal
 *.db-wal
 *.db-shm
