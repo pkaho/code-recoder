@@ -1,0 +1,46 @@
+# ---- Node / Vite 前端构建 ----
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Rust / Tauri 构建 ----
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# ---- 打包产物（可由源码重新构建）----
+*.exe
+*.msi
+*.dmg
+*.app
+*.deb
+*.rpm
+*.AppImage
+
+# ---- 运行时数据库与配置（含真实作品数据，勿提交）----
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+config.txt
+download_tool_错误日志.txt
+diag.txt
+diag_start.txt
+
+# ---- 隔离验证目录与调试截图 ----
+verify/
+tools/*.png
+tools/*.miora
+*.miora
+
+# ---- 编辑器 / 系统文件 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
